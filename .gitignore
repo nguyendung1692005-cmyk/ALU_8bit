@@ -1,0 +1,15 @@
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+build/
+
+*.bak
+*.qws
+*.sof
+*.vcd
+*.vpd
+*.wlf
+*.jou
+*.log
